@@ -119,7 +119,7 @@
     if (c.instagram) links.push(ext(c.instagram.url, 'Instagram<small>@' + esc(c.instagram.handle) + '</small>', 'contact__link'));
     if (c.facebook) links.push(ext(c.facebook.url, 'Facebook<small>' + esc(c.facebook.label) + '</small>', 'contact__link'));
     links.push(ext('comp.html', 'Comp Card<small>可列印 A4</small>', 'contact__link'));
-    if (SITE.drive) links.push(ext(SITE.drive, '雲端資料夾<small>高解析照片</small>', 'contact__link'));
+    //if (SITE.drive) links.push(ext(SITE.drive, '雲端資料夾<small>高解析照片</small>', 'contact__link'));
     if (SITE.playlists && SITE.playlists.all) links.push(ext(App.yt.playlist(SITE.playlists.all.id), 'YouTube<small>' + esc(SITE.playlists.all.label) + '</small>', 'contact__link'));
     if (c.agent) links.unshift('<p class="contact__agent">經紀：' + esc(c.agent) + '</p>');
 
