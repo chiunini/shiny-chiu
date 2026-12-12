@@ -212,7 +212,7 @@ window.SITE = {
   ]
  },
  "url": "https://nice923boss.github.io/shiny-chiu/",
- "credit": "製作者：黃政文",
+ "credit": "",
  "hero": {
   "src": "assets/video/hero.mp4",
   "mobile": "assets/video/hero-m.mp4",
