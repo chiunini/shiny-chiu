@@ -150,7 +150,7 @@
       '<div class="footer__meta"><p>© ' + year + ' ' + esc(SITE.name) + ' ' + esc(SITE.nameEn) + '</p>' +
       '<p>作品資料更新至 ' + esc(SITE.stats.asOf) + '・觀看數取自 YouTube</p>' +
       '<a class="footer__top" href="#top">回到頂端<span>↑</span></a></div>' +
-      '<p class="footer__credit">' + esc(SITE.credit || '製作者：黃政文') + '</p>';
+      '<p class="footer__credit">' + esc(SITE.credit || '') + '</p>';
   });
 
   // ------------------------------------------------------------------ global handlers
