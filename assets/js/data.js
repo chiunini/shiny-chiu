@@ -126,21 +126,6 @@ window.SITE = {
    "yt": "K7n1tvd8sgE",
    "label": "Showreel 作品精華",
    "dur": 128
-  },
-  {
-   "yt": "dJZo_NKfHFk",
-   "label": "Showreel 2019",
-   "dur": 126
-  },
-  {
-   "yt": "-P0Xv2p5u4s",
-   "label": "自我介紹 2026",
-   "dur": 9
-  },
-  {
-   "yt": "EFPJXdN8ty8",
-   "label": "自我介紹 2026.08",
-   "dur": 11
   }
  ],
  "playlists": {
